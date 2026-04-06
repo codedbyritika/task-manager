@@ -1,13 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task_manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+    <div class="container">
+        <!--heading-->
+        <div class="header">My Task Manager</div>
+
+        <!--adding task section-->
+        <div class="addTask">
+            <input type="text" placeholder="Add a new Task" id="inputTask">
+            <button>Add Task</button>
+        </div>
+        
+        <!--list of tasks after clicking button-->
+        <ul class="task-List" id="taskList"></ul>
+    </div>
     <script src="script.js"></script>
 </body>
+
 </html>
