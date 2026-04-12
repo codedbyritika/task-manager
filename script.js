@@ -6,7 +6,7 @@ function addTask(){
     newTask.textContent=document.getElementById('inputTask').value
 
 
-    //after adding input input fied should be empty
+    //after adding input ,input fied should be empty
     document.getElementById('inputTask').value="";
 
     deleteTask(newTask);
