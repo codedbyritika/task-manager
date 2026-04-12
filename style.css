@@ -20,7 +20,7 @@ body,html{
     background-color:#FFE066 ;
     height: auto;
     width:25vw;
-    height: 50vh;
+    height: auto;
     box-shadow: 4px 5px 6px black;
 }
 
@@ -53,4 +53,23 @@ button{
 button:hover{
     border: 1.2px solid black;
     box-shadow: 2px 2px 2px;
+}
+/* .task-List {
+    list-style-position: inside;
+    padding: 10px;
+} */
+
+
+ul{
+    list-style: none;
+    padding: 15px;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 8px;
+    margin-bottom: 7px;
 }
